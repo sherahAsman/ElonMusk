@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Elon Musk | Biography Book</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: radial-gradient(circle at top, #0a0f2c, #000);
+            color: #eaeaea;
+            line-height: 1.7;
+        }
+
+        section, footer {
+            max-width: 1100px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h1, h2 {
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #cfd9ff;
+        }
+
+        /* ================= HERO ================= */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+            min-height: 90vh;
+        }
+
+        .hero img {
+            width: 320px;
+            border-radius: 12px;
+            box-shadow: 0 0 40px rgba(255,0,0,0.3),
+                        0 0 40px rgba(0,150,255,0.3);
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 700;
+            background: linear-gradient(90deg, #ff2a2a, #3fa9f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: linear-gradient(90deg, #ff2a2a, #3fa9f5);
+            color: #fff;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s ease;
+            box-shadow: 0 0 20px rgba(255,0,0,0.4);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 30px rgba(0,150,255,0.6);
+        }
+
+        /* ================= CARD ================= */
+        .card {
+            background: linear-gradient(145deg, #0d122e, #000);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 0 25px rgba(0,150,255,0.15);
+        }
+
+        /* ================= HIGHLIGHTS ================= */
+        .highlights ol {
+            padding-left: 20px;
+        }
+
+        .highlights li {
+            margin-bottom: 12px;
+        }
+
+        /* ================= AUTHOR ================= */
+        .author {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .author img {
+            width: 220px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(255,0,0,0.3);
+        }
+
+        /* ================= TESTIMONIAL ================= */
+        .testimonial {
+            border-left: 4px solid;
+            border-image: linear-gradient(to bottom, #ff2a2a, #3fa9f5) 1;
+            padding-left: 20px;
+            margin-bottom: 20px;
+            font-style: italic;
+            color: #cccccc;
+        }
+
+        /* ================= FORM ================= */
+        form input, form textarea {
+            width: 100%;
+            padding: 14px;
+            background: #050817;
+            border: 1px solid #2a3cff;
+            color: #fff;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        form button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(90deg, #ff2a2a, #3fa9f5);
+            color: #fff;
+            border: none;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 30px;
+        }
+
+        /* ================= FOOTER ================= */
+        footer {
+            background: #000;
+            text-align: center;
+            font-size: 14px;
+            padding: 30px 20px;
+            border-top: 1px solid #2a3cff;
+        }
+
+        footer a {
+            color: #bfbfbf;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #3fa9f5;
+        }
+
+        /* ================= RESPONSIVE ================= */
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+            }
+
+            .hero img {
+                margin: auto;
+            }
+
+            .author {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <img src="book.jpg" alt="Elon Musk Book Cover">
+
+    <div>
+        <h1>Elon Musk</h1>
+        <p>Visionary. Innovator. Architect of the Future.</p>
+
+        <a href="https://www.amazon.com/Elon-Musk-Walter-Isaacson/dp/1982181281" target="_blank">
+            <button class="btn">Buy the Book</button>
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="card">
+    <h2>About the Book</h2>
+
+    <p>
+        <strong>Elon Musk</strong> by Walter Isaacson is a deeply revealing biography of one of the most
+        influential and controversial innovators of our time. The book explores Musk’s journey from a
+        troubled childhood in South Africa to becoming the driving force behind revolutionary companies
+        such as Tesla, SpaceX, Neuralink, and Twitter.
+    </p>
+
+    <p>
+        As a child, Musk endured severe bullying and emotional trauma, experiences that profoundly shaped
+        his personality and worldview. These early hardships contributed to the development of his intense
+        work ethic, emotional volatility, and relentless drive to prove himself. Isaacson highlights how
+        these struggles became both a source of strength and inner conflict throughout Musk’s life.
+    </p>
+
+    <p>
+        The biography examines Musk’s complex character  a visionary leader with an extraordinary tolerance
+        for risk, a craving for urgency, and a deep sense of mission. While his ambition has fueled groundbreaking
+        innovations in electric vehicles and space exploration, it has also led to turbulent relationships
+        and controversial leadership decisions.
+    </p>
+
+    <p>
+        Beginning in 2022, Isaacson closely followed Musk for over two years, attending meetings, visiting
+        factories, and conducting extensive interviews with Musk, his family, friends, employees, and critics.
+        This unprecedented access provides readers with an honest, behind-the-scenes look at how Musk operates
+        under extreme pressure.
+    </p>
+
+    <p>
+        Ultimately, the book raises an important question: are the personal demons that drive Elon Musk also
+        the very forces that enable his extraordinary innovation and impact on the future of humanity?
+        This biography offers a compelling exploration of ambition, resilience, and the cost of progress.
+    </p>
+</section>
+
+
+<!-- HIGHLIGHTS -->
+<section class="card highlights">
+    <h2>Key Highlights</h2>
+    <ol>
+        <li>The rise of Tesla and electric vehicles</li>
+        <li>SpaceX and private space exploration</li>
+        <li>Neuralink and future human-AI integration</li>
+        <li>Leadership under extreme pressure</li>
+    </ol>
+</section>
+
+<!-- AUTHOR -->
+<section class="card author">
+    <img src="author.jpg" alt="Walter Isaacson">
+
+    <div>
+        <h2>About the Author</h2>
+
+        <p>
+            <strong>Walter Isaacson</strong> is one of the most
+            respected biographers and historians of our time. His most recent book,
+            <em>The Greatest Sentence Ever Written</em>, further reflects his deep interest in history,
+            innovation, and the individuals who shape human progress.
+        </p>
+
+        <p>
+            Isaacson is the author of numerous internationally acclaimed biographies, including
+            <em>Elon Musk</em>,
+            <em>The Code Breaker: Jennifer Doudna, Gene Editing, and the Future of the Human Race</em>,
+            <em>Leonardo da Vinci</em>,
+            <em>Steve Jobs</em>,
+            <em>Einstein: His Life and Universe</em>,
+            <em>Benjamin Franklin: An American Life</em>,
+            <em>The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution</em>,
+            and <em>Kissinger: A Biography</em>.
+            He is also the coauthor of <em>The Wise Men: Six Friends and the World They Made</em>.
+        </p>
+
+        <p>
+            Beyond his writing career, Isaacson has held several prominent leadership roles.
+            He is a Professor of History at Tulane University and has previously served as the
+            Chief Executive Officer of the Aspen Institute, chairman of CNN, and editor of
+            <em>Time</em> magazine.
+        </p>
+
+        <p>
+            In recognition of his contributions to literature, history, and the humanities,
+            Walter Isaacson was awarded the <strong>National Humanities Medal</strong> in 2023.
+        </p>
+    </div>
+</section>
+
+
+<!-- REVIEW -->
+<section class="card">
+    <h2>Book Review</h2>
+    <p>
+        This biography is praised for its honesty and depth, revealing both
+        the brilliance and imperfections of Elon Musk.
+    </p>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="card">
+    <h2>What Readers Say</h2>
+
+    <div class="testimonial">
+        “A powerful portrait of a modern visionary.”
+    </div>
+
+    <div class="testimonial">
+        “An inspiring and brutally honest biography.”
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="card">
+    <h2>Contact & Purchase</h2>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Elon Musk Book </p>
+    <p>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+    </p>
+</footer>
+
+</body>
+</html>
+
+
+
+
